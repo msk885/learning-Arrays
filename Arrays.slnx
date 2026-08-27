@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Arrays/Arrays.vcxproj" Id="a94ea427-092c-4a9a-84b7-f9e9a088e78b" />
+</Solution>
